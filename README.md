@@ -1,5 +1,9 @@
 # Vignesh D — Engineering Portfolio Web Application
 
+- **Live Portfolio (24/7 GitHub Pages):** https://26ec360-hub.github.io/
+- **Downloadable Resume PDF:** https://26ec360-hub.github.io/assets/Vignesh_D_Resume.pdf
+- **GitHub Profile:** https://github.com/26ec360-hub
+
 Public academic and engineering portfolio for **Vignesh D** (B.E. Electronics and Communication Engineering, 2026–2030, KPR Institute of Engineering and Technology, Coimbatore).
 
 ## Stack & Portability
